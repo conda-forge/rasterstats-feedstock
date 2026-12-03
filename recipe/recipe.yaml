@@ -1,7 +1,8 @@
 schema_version: 1
-
+  
 context:
-  version: "0.21.0"
+  version: "0.22.0"
+  python_min: "3.12"
 
 package:
   name: rasterstats
@@ -9,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rasterstats/rasterstats-${{ version }}.tar.gz
-  sha256: 2b955f6775b7f641c8094d00bc4381492184ba162b5dba1baa69df8db98efa5f
+  sha256: 884fef12cc11ddb7c29fbc24a1a62ba05bcfe4c299ec2ac4389f359d90ac236b
 
 build:
   number: 0
