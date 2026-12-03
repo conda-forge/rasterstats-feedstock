@@ -1,8 +1,8 @@
 schema_version: 1
-python_min: "3.12"
   
 context:
   version: "0.22.0"
+  python_min: "3.12"
 
 package:
   name: rasterstats
